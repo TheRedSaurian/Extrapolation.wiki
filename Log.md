@@ -1,4 +1,5 @@
 13/11/24
+
 My version of the grabby aliens model has a fair few edits.
 
 Hard steps are quantified in my model. Abiogenesis, eukaryogenesis, cell differentiation, complexity explosion (á la Cambrian. Or Avalon), exaptions to cumulative cultural evolution (Mussini, 2023), sophonce. Not all of them are exponential, though this may change. I feel like a normal distribution fits some of them better, purely vibes based.
